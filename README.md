@@ -1,4 +1,4 @@
-# The Role of Brazilian Institutions in Monitoring Brazilian Crops Using Synthetic Aperture Radar
+# The Role of Brazilian Institutions in Monitoring Brazilian Crops Using Radar
 ### Ana Larissa R. Freitas and Fábio Furlan Gama
 Data and code for a bibliometric review of SAR applications in Brazilian crops as part of the paper submited to Science & Technology Journals - S&TJ (ISSN: 0104-1096)
 
