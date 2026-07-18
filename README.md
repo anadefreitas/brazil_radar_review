@@ -46,3 +46,6 @@ Finally, the geographical distribution of study sites was assessed by integratin
 ## References
 - Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W. M. (2021). How to conduct a bibliometric analysis: An overview and guidelines. Journal of Business Research, 133, 285–296.
 - Zupic, I., & Čater, T. (2015). Bibliometric Methods in Management and Organization. Organizational Research Methods, 18(3), 429–472.
+
+## Acknowledgments
+This study was partially financed by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES), Brazil, Finance Code 001, grants # 88887.948252/2024-00 and 88881.219564/2025-01. We thank the “Programa Base de Informações Georreferenciadas” (BIG) and “Projeto Brazil Data Cube” (BDC) at INPE for the computational infrastructure.
