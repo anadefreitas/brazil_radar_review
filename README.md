@@ -21,26 +21,27 @@ Finally, the geographical distribution of study sites was assessed by integratin
 ## Bibliometric Results
 #### Results obtained from the data and code available here.
 
-* Top 10 journals
+* Top journals
 <img width="1000" height="469" alt="figure_4" src="https://github.com/user-attachments/assets/dbbebafb-d71f-4252-9b3a-0509ad330977" />
 
 * Ranking of leading institutions
 <img width="1348" height="500" alt="figure_5" src="https://github.com/user-attachments/assets/a2ae3565-5b19-489e-a5c2-c2773d2a875a" />
 
 * Institutional collaboration network
-<img width="1124" height="683" alt="figure_6" src="https://github.com/user-attachments/assets/09d14a88-95ac-4e78-8fd4-ad879a9ff018" />
+<img width="1266" height="799" alt="plot_zoom_png (1)" src="https://github.com/user-attachments/assets/cb8a2dee-a82b-4f90-bd21-8089eac70d92" />
 
 * Author collaboration network - Phase 1
-<img width="420" height="720" alt="1000215723" src="https://github.com/user-attachments/assets/3404e066-a024-45c1-a9ec-c958b287afbf" />
+<img width="582" height="807" alt="17844135117602722663234699830903" src="https://github.com/user-attachments/assets/acb234e3-5430-426d-9f0e-01d771906814" />
 
 * Author collaboration network - Phase 2
-<img width="800" height="720" alt="1000215722" src="https://github.com/user-attachments/assets/b5de2bc0-cf54-4329-840c-f2726f91d3b8" />
+<img width="1231" height="847" alt="17844140548461280462135632479816" src="https://github.com/user-attachments/assets/ba81c361-8f57-4193-8c67-cf7baadcaae6" />
 
 * Keyword cloud
 <img width="961" height="486" alt="figure_8" src="https://github.com/user-attachments/assets/d96fdd8d-3d01-4587-a90f-de32d531df27" />
 
 * Spatial distribution of study areas over Brazil
-<img width="900" height="379" alt="figure_9" src="https://github.com/user-attachments/assets/b739e086-d3f1-4695-a31b-0c1f5cad7644" />
+<img width="939" height="546" alt="17844141881581907340613989220087" src="https://github.com/user-attachments/assets/f09d28d6-4aba-4863-8584-f30e178a4274" />
+
 
 ## References
 - Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W. M. (2021). How to conduct a bibliometric analysis: An overview and guidelines. Journal of Business Research, 133, 285–296.
