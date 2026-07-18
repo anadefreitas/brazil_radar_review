@@ -12,23 +12,25 @@
 # Data source:
 # Manually curated database of 30 publications retrieved
 # from Scopus and Web of Science.
+# R version: 4.5.2
 # ============================================================
 
 # ============================================================
 # 1. Load Required Packages
 # ============================================================
 
-library(tidyverse)
-library(lubridate)
-library(igraph)
-library(ggraph)
-library(tidytext)
-library(wordcloud)
-library(RColorBrewer)
-library(sf)
-library(geobr)
-library(ggspatial)
-library(patchwork)
+library(tidyverse) # v. 2.0.0
+library(lubridate) # v. 1.9.4
+library(igraph) # v. 2.2.1  
+library(ggraph) # v. 2.2.2
+library(tidytext) # v. 0.4.3
+library(wordcloud) # v. 2.6 
+library(RColorBrewer) # v. 1.1-3
+library(sf) # v. 1.0-22 
+library(geobr) # v. 1.9.1 
+library(ggspatial) # v. 1.1.10
+library(ggplot)# v. 2_4.0.1 
+library(patchwork) # v. 1.3.2
 
 # ============================================================
 # 2. Import and Preprocess Dataset
@@ -46,6 +48,7 @@ library(patchwork)
 # Territory.Abbreviation
 # Citation.Number.from.Scholar
 # Number.of.References
+# Source.Title
 #
 # Variables containing multiple authors, institutions,
 # states or keywords must be separated by semicolons (;).
@@ -872,4 +875,61 @@ ggplot(map_data) +
     strip.text = element_text(face = "bold"),
     axis.title = element_blank(),
     panel.grid.major = element_line(color = "gray85")
+  )
+
+# ============================================================
+# 9. Top Publishing Journals
+# ============================================================
+# Objective:
+# Identify the journals with the largest number of publications
+# included in the bibliographic database.
+#
+# Only the ten most productive journals are displayed.
+# ============================================================
+
+# ============================================================
+# Standardize journal names
+# ============================================================
+
+df <- df %>%
+  mutate(
+    Source.Title.Normalized = Source.Title %>%
+      str_squish() %>%   # Remove extra spaces
+      str_trim() %>%     # Remove leading/trailing spaces
+      str_to_upper()     # Convert to UPPERCASE
+  )
+
+top_journals <- df %>%
+  count(Source.Title.Normalized, name = "n_documents") %>%
+  slice_max(n_documents, n = 20, with_ties = FALSE) %>%
+  mutate(
+    Source.Title.Normalized = reorder(
+      Source.Title.Normalized,
+      n_documents
+    )
+  )
+
+ggplot(top_journals,
+       aes(x = n_documents,
+           y = Source.Title.Normalized)) +
+  
+  geom_col(fill = "#8B4513", width = 0.75) +
+  
+  scale_x_continuous(
+    breaks = seq(0, max(top_journals$n_documents), by = 1),
+    expand = expansion(mult = c(0, 0.05))
+  ) +
+  
+  labs(
+    title = "Top Publishing Journals",
+    x = "Number of Publications",
+    y = NULL
+  ) +
+  
+  theme_minimal(base_size = 14) +
+  
+  theme(
+    plot.title = element_text(face = "bold"),
+    axis.text.y = element_text(size = 11),
+    panel.grid.minor = element_blank()
   )
